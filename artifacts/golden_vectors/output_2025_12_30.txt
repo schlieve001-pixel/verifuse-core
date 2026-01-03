@@ -1,0 +1,22 @@
+
+============================================================
+VERIFUSE RTI - PATENT ENABLEMENT VECTORS (APPENDIX A)
+============================================================
+
+[STEP 1] RTI-0 GENESIS STATE
+Input Dict:      {"device_id": "VF-HW-8821", "timestamp": "2025-11-15T14:30:00Z", "policy_id": "POL-INSURANCE-V1"}
+Canonical (JCS): {"device_id":"VF-HW-8821","policy_id":"POL-INSURANCE-V1","timestamp":"2025-11-15T14:30:00Z"}
+RTI-0 Digest:    0591047ed039366961b5e20aeb54e5ee28f12389268b72d0f4f957870e371a33
+
+[STEP 2] RTI-1 MEDIA BINDING (CHAINED)
+Input Dict:      {"file_name": "collision_front.jpg", "file_hash": "a1b2c3d4e5f6...", "sequence_index": 1}
+Previous Hash:   0591047ed039366961b5e20aeb54e5ee28f12389268b72d0f4f957870e371a33
+Fusion Input:    [H0_BYTES] + {"file_hash":"a1b2c3d4e5f6...","file_name":"collision_front.jpg","sequence_index":1}
+RTI-1 Digest:    dca81da38f2854c669df40f40d40a87a21177d94d23f811b7f8df054c42a317f
+
+[STEP 3] AVALANCHE / TAMPER EVIDENCE
+Change:          Timestamp +1 second
+New RTI-0 Hash:  33b52b3745a278a605f7dd808efacc2cf82f3420cfc2bf106819afdc657a6d85
+New RTI-1 Hash:  44158f62e1467bbe59ff704d5cd80e6ba811a858e621e275d93a7a5ef27fdcc9
+
+[RESULT] SUCCESS: Downstream hash H1 changed completely.

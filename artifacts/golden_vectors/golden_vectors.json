@@ -1,0 +1,146 @@
+[
+  {
+    "id": "VALID_01",
+    "layers": [
+      {
+        "device_id": "vfr-secure-enclave-001",
+        "boot_state": "verified_green",
+        "timestamp": "2026-01-02T12:00:00Z"
+      },
+      [
+        {
+          "file_id": "img1.jpg",
+          "hash": "a1b2c3d4"
+        },
+        {
+          "file_id": "img2.jpg",
+          "hash": "e5f6g7h8"
+        }
+      ],
+      {
+        "policy_id": "POL-INSURANCE-V1",
+        "roles": [
+          "agent"
+        ],
+        "sequence": "strict"
+      },
+      {
+        "role": "agent",
+        "intent_anchor": "Inspection Unit 4B",
+        "salt": "random_salt_x99"
+      },
+      {
+        "time_skew_ok": true,
+        "env_stable": true
+      }
+    ],
+    "env_vector": {
+      "wifi_fingerprint": "a1:b2:c3",
+      "gps_coarse": "39.7,-105.0"
+    },
+    "chain_hashes": [
+      "6eba3d273d8c06ea2a1c7711b5c096403d72d23ac9b87df302da326bc2c5b4da",
+      "2848217021c86719d686b96d8c43216a5e6c744657ebb7f85c4e82b83b232f83",
+      "79362a5a6673afe75b1b395b80efd9832c258ded3fbc81da1359f98c0cdda057",
+      "392b5941873535bb8c843a082f53c9143f67bc7ba4d2b1d83481c966a8c73bd2",
+      "e0ebc52ffd5aa7ca400dc65427a2449e795eafb9255928d5f1eeb651ffcf310a",
+      "c26f9bcc883ba437dbed40e996585701fd29666bae36fa0f413481bebdb3ee1e"
+    ]
+  },
+  {
+    "id": "TAMPERED_MEDIA_02",
+    "layers": [
+      {
+        "device_id": "vfr-secure-enclave-001",
+        "boot_state": "verified_green",
+        "timestamp": "2026-01-02T12:00:00Z"
+      },
+      [
+        {
+          "file_id": "img1.jpg",
+          "hash": "a1b2c3d4"
+        },
+        {
+          "file_id": "img2.jpg",
+          "hash": "e5f6g7h8"
+        }
+      ],
+      {
+        "policy_id": "POL-INSURANCE-V1",
+        "roles": [
+          "agent"
+        ],
+        "sequence": "strict"
+      },
+      {
+        "role": "agent",
+        "intent_anchor": "Inspection Unit 4B",
+        "salt": "random_salt_x99"
+      },
+      {
+        "time_skew_ok": true,
+        "env_stable": true
+      }
+    ],
+    "env_vector": {
+      "wifi_fingerprint": "a1:b2:c3",
+      "gps_coarse": "39.7,-105.0"
+    },
+    "chain_hashes": [
+      "6eba3d273d8c06ea2a1c7711b5c096403d72d23ac9b87df302da326bc2c5b4da",
+      "BAD_HASH",
+      "79362a5a6673afe75b1b395b80efd9832c258ded3fbc81da1359f98c0cdda057",
+      "392b5941873535bb8c843a082f53c9143f67bc7ba4d2b1d83481c966a8c73bd2",
+      "e0ebc52ffd5aa7ca400dc65427a2449e795eafb9255928d5f1eeb651ffcf310a",
+      "c26f9bcc883ba437dbed40e996585701fd29666bae36fa0f413481bebdb3ee1e"
+    ]
+  },
+  {
+    "id": "ENV_DRIFT_03",
+    "layers": [
+      {
+        "device_id": "vfr-secure-enclave-001",
+        "boot_state": "verified_green",
+        "timestamp": "2026-01-02T12:00:00Z"
+      },
+      [
+        {
+          "file_id": "img1.jpg",
+          "hash": "a1b2c3d4"
+        },
+        {
+          "file_id": "img2.jpg",
+          "hash": "e5f6g7h8"
+        }
+      ],
+      {
+        "policy_id": "POL-INSURANCE-V1",
+        "roles": [
+          "agent"
+        ],
+        "sequence": "strict"
+      },
+      {
+        "role": "agent",
+        "intent_anchor": "Inspection Unit 4B",
+        "salt": "random_salt_x99"
+      },
+      {
+        "time_skew_ok": true,
+        "env_stable": true
+      }
+    ],
+    "env_vector": {
+      "wifi_fingerprint": "CHANGED_BSSID",
+      "gps_coarse": "39.7,-105.0"
+    },
+    "chain_hashes": [
+      "6eba3d273d8c06ea2a1c7711b5c096403d72d23ac9b87df302da326bc2c5b4da",
+      "2848217021c86719d686b96d8c43216a5e6c744657ebb7f85c4e82b83b232f83",
+      "79362a5a6673afe75b1b395b80efd9832c258ded3fbc81da1359f98c0cdda057",
+      "392b5941873535bb8c843a082f53c9143f67bc7ba4d2b1d83481c966a8c73bd2",
+      "e0ebc52ffd5aa7ca400dc65427a2449e795eafb9255928d5f1eeb651ffcf310a",
+      "c26f9bcc883ba437dbed40e996585701fd29666bae36fa0f413481bebdb3ee1e"
+    ]
+  }
+]
